@@ -1,4 +1,4 @@
-<picture><img src="assets/title.svg" width="480" alt="Detto, fatto."></picture>
+<picture><img src="assets/words.svg" width="480" alt="Detto, fatto."></picture>
 
 Head of Engineering di [yourang.ai](https://yourang.ai/). Decido cosa costruire, poi lo costruisco.<br>
 33.085 chiamate gestite da yourang.ai in trenta giorni, dal 26 ottobre al 24 novembre 2026.
